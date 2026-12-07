@@ -91,16 +91,6 @@ Hey! I'm Kush, a Computer Engineering undergraduate at **CSPIT, CHARUSAT**, inte
 
 ---
 
-## 🧩 LeetCode Stats
-
-<div align="center">
-
-<img src="https://leetcard.jacoblin.cool/Kush_Patel_07?theme=dark&font=JetBrains+Mono&ext=contest" width="75%" alt="LeetCode statistics"/>
-
-</div>
-
----
-
 ## 🐍 Contribution Snake
 
 <div align="center">
