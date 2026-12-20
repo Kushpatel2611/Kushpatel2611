@@ -74,22 +74,14 @@ Hey! I'm Kush, a Computer Engineering undergraduate at **CSPIT, CHARUSAT**, inte
 - 🔹 Learn vulnerability assessment, risk analysis, and remediation
 - 🔹 Build and document hands-on cybersecurity projects
 
----
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Kushpatel2611&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kushpatel2611&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top Languages"/>
+</p>
 
-<a href="https://github.com/Kushpatel2611">
-  <img src="https://github-stats-extended.vercel.app/api?username=Kushpatel2611&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub Statistics"/>
-</a>
-<a href="https://github.com/Kushpatel2611">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Kushpatel2611&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165" alt="Most Used Languages"/>
-</a>
-
-</div>
-
----
 
 ## 🐍 Contribution Snake
 
